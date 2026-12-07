@@ -6,7 +6,7 @@
     - { title: "Programação aplicada com C e Arduino - Integrado", code: "36 aulas", url: "/progarduino/", nivel: "Integrado" }
     - { title: "Lógica de Programação - Superior", code: "36 aulas", url: "/logica/", nivel: "Superior" }
     - { title: "Estruturas de dados e seus algoritmos - Superior", code: "36 aulas", url: "/estruturas/", nivel: "Superior" }
-- group: "Superior"
+- group: "Disciplinas Cursos Superiores"
   icon: "fa-building-columns"
   courses:
     - { title: "Algoritmos e Estruturas de Dados", code: "ADS · INF-006", url: "/algoritmos/" }
@@ -20,14 +20,3 @@
     - { title: "Criptografia", url: "/cripto/" }
     - { title: "Arduino", url: "/arduino/" }
     - { title: "Python – Problemas e Soluções", url: "/problemas/" }
-- group: "Integrado"
-  icon: "fa-school"
-  courses:
-    - { title: "Lógica de Programação – Eletrônica", code: "9822-G1", url: "/generalC/" }
-    - { title: "Lógica de Programação – Automação", code: "5821", url: "/generalC/" }
-    - { title: "Informática Básica – Edificações", code: "1811", url: "/infobasica/" }
-    - { title: "Informática Básica – Edificações", code: "1813", url: "/infobasica/" }
-    - { title: "Informática I – Química", code: "INF081", url: "/quimica/" }
-    - { title: "Lógica de Programação II – Eletrônica", code: "LPR082", url: "/eletronica/" }
-    - { title: "Lógica de Programação II – Automação", code: "LPR082", url: "/automacao/" }
-    - { title: "Informática – Mecânica", code: "INF681", url: "/mecanica/" }
